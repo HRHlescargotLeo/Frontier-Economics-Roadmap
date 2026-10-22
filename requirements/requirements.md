@@ -1,14 +1,13 @@
 # Frontier Economics website roadmap — prototype requirements
 
-Version 1 (greyscale) · 1 October 2026 · ClerksWell
-
-Source: phase 1 opportunities review (idea numbers in brackets refer to that list). Out of scope throughout: anything the FE Facelift project covers — homepage banner, featured items, accordion, image-and-text tiles, people profile, people directory, palette, Steelfish licence, icon set. Where a prototype needs one of those, it links to it and does not redesign it.
+Source: opportunities review (idea numbers in brackets refer to that list). Out of scope throughout: anything the FE Facelift project covers — homepage banner, featured items, accordion, image-and-text tiles, people profile, people directory, palette, Steelfish licence, icon set. Where a prototype needs one of those, it links to it and does not redesign it.
 
 ## Global
 - **R01** A prototype navigator replaces Frontier's header (pack name, Overview, prototypes 1–5, Notes switch); a previous/next pager replaces the footer.
 - **R02** Notes switch, off by default and remembered for the session. On shows a "What we're proposing / Why" panel and numbered annotations (yellow behaviour, red open questions).
 - **R03** Context passes between pages with `?param=` links, with a sessionStorage fallback for hosts that strip query strings.
 - **R04** Works at 390px and 1440px with no sideways scroll; every control is keyboard-operable and Escape closes overlays.
+- **R06** Two tabs: "Big improvements" (the five concepts) and "Quick wins". The landing page and navigator switch between them; the pager stays within the current tab.
 - **R05** One taxonomy (13 sectors, 11 expertise areas, content types) drives every filter, tag and form in the pack. (34)
 
 ## Prototype 1 — Talk to the right person
@@ -53,3 +52,25 @@ Source: phase 1 opportunities review (idea numbers in brackets refer to that lis
 - **R52** Dated archive of Frontier Focus editions. (31)
 - **R53** Events: upcoming first with registration and add to calendar; past events with slides or recordings; an empty state that offers invitations. (32)
 - **R54** A compact sign-up module reused at the end of articles and topic hubs. (29)
+
+## Quick wins tab
+Each quick win is a standalone demo (`qw/qwNN.html`), shown as Today / Proposed where comparison helps. Not demonstrated separately (no visible change, or a process rather than a page): ideas 7 (enquiry tracking), 39 (duplicate URLs and casing), 41 (one H1 per page) and 43 (content ownership).
+
+- **R60** QW1 Name the team on every sector and expertise page. (3)
+- **R61** QW2 Contact details at the top of Contact us. (2)
+- **R62** QW3 One phone number format, held in one place. (6)
+- **R63** QW4 Case studies end with the case lead. (4)
+- **R64** QW5 Office pages lead with how to reach the office. (5)
+- **R65** QW6 Rankings on expertise pages. (11)
+- **R66** QW7 Dated, filterable case studies. (10)
+- **R67** QW8 News that leads with the outcome. (12)
+- **R68** QW9 Credit the commissioning client. (14)
+- **R69** QW10 Company figures that agree. (15)
+- **R70** QW11 A date on every article. (18)
+- **R71** QW12 Key findings box on long reads. (19)
+- **R72** QW13 Article structured data. (20)
+- **R73** QW14 Keep the featured article current. (21)
+- **R74** QW15 LinkedIn-first sharing. (22)
+- **R75** QW16 Frontier Focus sign-up. (29)
+- **R76** QW17 A dated newsletter archive. (31)
+- **R77** QW18 Video for everyone. (33)

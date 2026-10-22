@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Article structured data — Frontier quick win</title>
+  <link rel="stylesheet" href="~/css/base.css">
+  <link rel="stylesheet" href="~/css/components.css">
+  <link rel="stylesheet" href="~/css/theme.css">
+</head>
+<body data-tab="qw">
+  <!-- @@include header.html -->
+
+  <main id="main" class="flush">
+    <aside class="proposal" aria-label="About this quick win">
+      <div class="container">
+        <p class="proposal-eyebrow">Quick win 13 of 18 · idea 20</p>
+        <div class="proposal-grid">
+          <div><h2>What we're proposing</h2><p>Add Article and Report structured data (headline, author, date published and modified, publisher, topic) to every article, news, report and case study template, and set og:type to "article". It is invisible to readers and changes how the pages are described elsewhere.</p></div>
+          <div><h2>Why</h2><p>Article pages currently describe themselves as a "website" and carry only Organization structured data, with no author or date. Search engines and AI answers then have to guess who wrote a piece and when, which is how a 2020 article ends up presented as current.</p></div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="container qw-page" id="qw13">
+      <div class="page-intro">
+        <p class="area-kind">Quick win 13</p>
+        <h1>Article structured data</h1>
+        <p class="lead">Pages that tell search engines and AI tools what they are, who wrote them and when.</p>
+      </div>
+
+      <!-- QW13 (R72) -->
+      <div class="compare">
+        <section class="compare-col is-today" aria-labelledby="qw13-today">
+          <h2 class="compare-label" id="qw13-today">Today</h2>
+          <div class="compare-frame">
+            <p class="frame-kicker">In the page source today</p>
+            <pre class="code-mock">&lt;meta property="og:type" content="website"&gt;
+
+{
+  "@type": "Organization",
+  "name": "Frontier Economics",
+  "legalName": "Frontier Economics Limited",
+  "foundingDate": "1999"
+}</pre>
+          </div>
+        </section>
+        <section class="compare-col is-proposed" aria-labelledby="qw13-proposed">
+          <h2 class="compare-label" id="qw13-proposed">Proposed</h2>
+          <div class="compare-frame">
+            <p class="frame-kicker">In the page source, proposed</p>
+            <pre class="code-mock">&lt;meta property="og:type" content="article"&gt;
+
+{
+  "@type": "Article",
+  "headline": "North Sea oil and gas: tough trade-offs
+               facing UK policymakers",
+  "author": { "@type": "Person", "name": "Sharon White",
+              "jobTitle": "Chair" },
+  "datePublished": "2026-04-28",
+  "publisher": { "@type": "Organization",
+                 "name": "Frontier Economics" },
+  "about": ["Energy", "Public Policy"]
+}</pre>
+          </div>
+        </section>
+      </div>
+      <p class="wf-note" data-note="1"><span class="wf-note-label">Behaviour</span>Generated from fields the CMS already holds (title, author, date, tags), so editors do nothing extra.</p>
+
+    </div>
+  </main>
+
+  <!-- @@include footer.html -->
+  <script src="~/js/wireframe-core.js"></script>
+  <script src="~/js/data.js"></script>
+  <script src="~/js/wireframe.js"></script>
+  <script src="~/js/photos.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LinkedIn-first sharing — Frontier quick win</title>
+  <link rel="stylesheet" href="~/css/base.css">
+  <link rel="stylesheet" href="~/css/components.css">
+  <link rel="stylesheet" href="~/css/theme.css">
+</head>
+<body data-tab="qw">
+  <!-- @@include header.html -->
+
+  <main id="main" class="flush">
+    <aside class="proposal" aria-label="About this quick win">
+      <div class="container">
+        <p class="proposal-eyebrow">Quick win 15 of 18 · idea 22</p>
+        <div class="proposal-grid">
+          <div><h2>What we're proposing</h2><p>Reorder the share buttons on articles to put LinkedIn first, add Copy link and Email, and update the X link in the footer.</p></div>
+          <div><h2>Why</h2><p>Share buttons currently run Facebook, X, LinkedIn, and the footer still links to twitter.com/FrontierEcon. Frontier’s readers share economics on LinkedIn and by forwarding links, so the order might as well reflect that.</p></div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="container qw-page" id="qw15">
+      <div class="page-intro">
+        <p class="area-kind">Quick win 15</p>
+        <h1>LinkedIn-first sharing</h1>
+        <p class="lead">The share buttons people actually use, in that order, plus Copy link.</p>
+      </div>
+
+      <!-- QW15 (R74) -->
+      <div class="compare">
+        <section class="compare-col is-today" aria-labelledby="qw15-today">
+          <h2 class="compare-label" id="qw15-today">Today</h2>
+          <div class="compare-frame">
+            <p class="frame-kicker">Article share bar</p>
+            <div class="share-row"><span class="mock-icon">Facebook</span><span class="mock-icon">X</span><span class="mock-icon">LinkedIn</span></div>
+          </div>
+        </section>
+        <section class="compare-col is-proposed" aria-labelledby="qw15-proposed">
+          <h2 class="compare-label" id="qw15-proposed">Proposed</h2>
+          <div class="compare-frame">
+            <p class="frame-kicker">Article share bar</p>
+            <div class="share-row"><span class="muted small">Share</span><a class="btn btn-secondary btn-sm" href="#">LinkedIn</a><button type="button" class="btn btn-secondary btn-sm" data-copy-link>Copy link</button><a class="btn btn-secondary btn-sm" href="#">Email</a><a class="btn btn-secondary btn-sm" href="#">X</a></div>
+          </div>
+        </section>
+      </div>
+      <p class="wf-note" data-note="1"><span class="wf-note-label">Behaviour</span>Copy link works here: it copies this page’s address and confirms.</p>
+
+    </div>
+  </main>
+
+  <!-- @@include footer.html -->
+  <script src="~/js/wireframe-core.js"></script>
+  <script src="~/js/data.js"></script>
+  <script src="~/js/wireframe.js"></script>
+  <script src="~/js/photos.js"></script>
+</body>
+</html>

@@ -335,7 +335,7 @@ body.hub section { margin: 3rem 0; }
 .hub-footer { margin-top: 2rem; padding: 1.5rem 0; font-size: 0.875rem; color: var(--wf-text-muted); }
 
 /* ==========================================================================
-   V1.2 — prototype navigator, notes switch and proposal panel
+   Prototype navigator, notes switch and proposal panel
    Replaces Frontier's own header and footer so the pack reads as a set of
    prototypes, not a copy of the site.
    ========================================================================== */
@@ -629,3 +629,69 @@ a.tag:hover { border-color: var(--wf-action); color: var(--wf-action); text-deco
   .follow-chip::before { content: '\2605'; font-size: 0.8125rem; }
   .proto-nav-row { gap: 0 0.5rem; }
 }
+
+/* ==========================================================================
+   Two tabs and the Quick wins tab (R06, R60-R77)
+   ========================================================================== */
+.proto-tabs { display: flex; gap: 0.25rem; flex: none; }
+.proto-tabs a { padding: 0.35rem 0.7rem; border: 1px solid var(--wf-border-strong); border-radius: var(--wf-radius); color: var(--wf-text); font-size: 0.8125rem; font-weight: 600; white-space: nowrap; }
+.proto-tabs a[aria-current] { background: var(--wf-text); color: var(--wf-page); border-color: var(--wf-text); }
+[data-tab-nav][hidden], [data-tab-only][hidden] { display: none !important; }
+@media (max-width: 1480px) { .proto-tabs { order: 2; } .follow-chip { order: 3; } .notes-toggle { order: 4; } [data-tab-nav] { order: 5; flex-basis: 100%; } }
+@media (max-width: 560px) { .proto-tabs a { padding: 0.3rem 0.5rem; font-size: 0.75rem; } .proto-home span { display: none; } }
+.qw-links .n { min-width: 1.6rem; width: auto; padding: 0 0.3rem; border-radius: 999px; }
+.hub-tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; max-width: 640px; margin-top: 1.5rem; }
+.hub-tabs a { display: grid; gap: 0.15rem; padding: 0.9rem 1rem; border: 1px solid var(--wf-border-strong); border-radius: var(--wf-radius); color: var(--wf-text); }
+.hub-tabs a[aria-current] { border-width: 2px; border-color: var(--wf-text); }
+.hub-tabs span { font-size: 0.875rem; color: var(--wf-text-muted); }
+@media (max-width: 480px) { .hub-tabs { grid-template-columns: minmax(0, 1fr); } }
+.qw-grid { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.25rem; }
+.qw-card { border: 1px solid var(--wf-border); border-radius: var(--wf-radius); padding: 1.25rem; display: flex; flex-direction: column; align-items: flex-start; gap: 0.5rem; }
+.qw-card h3 { font-size: 1.125rem; margin: 0; }
+.qw-card p { margin: 0; }
+.qw-card .btn { margin-top: auto; }
+.qw-num { font-weight: 700; font-size: 0.8125rem; border: 1px solid var(--wf-text); border-radius: var(--wf-radius); padding: 0.1rem 0.4rem; }
+.compare { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; align-items: start; margin-bottom: 2rem; }
+@media (max-width: 900px) { .compare { grid-template-columns: minmax(0, 1fr); } }
+.compare-label { font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.5rem; }
+.compare-frame { border: 1px solid var(--wf-border-strong); border-radius: var(--wf-radius); padding: 1.25rem; min-width: 0; }
+.is-proposed .compare-frame { border-width: 2px; border-color: var(--wf-text); }
+.frame-kicker { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--wf-text-muted); margin-bottom: 0.75rem; }
+.frame-h { font-size: 1.5rem; }
+.mock-office { padding: 0.75rem 0; border-bottom: 1px solid var(--wf-border); display: grid; gap: 0.25rem; }
+.mock-office p { margin: 0; font-size: 0.9375rem; }
+.mock-cta, .mock-caps { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; font-weight: 600; }
+.mock-icon { display: inline-flex; padding: 0.35rem 0.6rem; border: 1px solid var(--wf-border-strong); border-radius: 999px; font-size: 0.8125rem; }
+.route-list { list-style: none; display: grid; gap: 0.75rem; }
+.route-list li { display: grid; gap: 0.1rem; padding: 0.75rem 1rem; border: 1px solid var(--wf-border); border-radius: var(--wf-radius); overflow-wrap: anywhere; }
+.mock-kv div { grid-template-columns: 120px minmax(0, 1fr); }
+.auth-mock { display: grid; gap: 0.1rem; border-left: 1px solid var(--wf-text); padding-left: 1rem; margin-top: 1rem; }
+.code-mock { background: var(--wf-surface); border: 1px solid var(--wf-border); padding: 1rem; overflow-x: auto; font-size: 0.8125rem; line-height: 1.5; max-width: 100%; }
+.featured-mock { border: 1px solid var(--wf-border-strong); padding: 1rem; margin-bottom: 0.5rem; }
+.featured-mock h3 { margin: 0.25rem 0; }
+.small-lead { font-size: 1.0625rem; }
+.video-blocked { background: var(--wf-surface); border: 1px solid var(--wf-border); padding: 1.5rem; display: grid; gap: 0.75rem; aspect-ratio: 16 / 9; align-content: center; }
+.video-blocked p { margin: 0; }
+.video-frame { position: relative; margin-bottom: 0.75rem; }
+.video-play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 64px; height: 64px; border-radius: 50%; border: 2px solid var(--wf-text); background: var(--wf-page); font-size: 1.25rem; cursor: pointer; color: var(--wf-text); }
+.video-state { position: absolute; left: 0.75rem; bottom: 0.25rem; background: var(--wf-page); padding: 0.2rem 0.5rem; font-size: 0.8125rem; margin: 0; }
+.qw-signup { grid-template-columns: minmax(0, 1fr); margin: 0; }
+.qw-signup .field { margin-bottom: 0.9rem; }
+.proto-pager a { max-width: calc(50% - 0.5rem); min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 1480px) {
+  .proto-nav nav.proto-tabs { order: 2; flex-basis: auto; }
+  .proto-nav .follow-chip { order: 3; margin-left: auto; }
+  .proto-nav .notes-toggle { order: 4; margin-left: 0; }
+  .proto-nav .follow-chip[hidden] + .notes-toggle { margin-left: auto; }
+  .proto-nav nav[data-tab-nav] { order: 5; flex-basis: 100%; }
+}
+@media (min-width: 1481px) { .proto-nav .follow-chip, .proto-nav .notes-toggle { margin-left: 0; } .proto-nav nav[data-tab-nav] { flex: 1; } }
+/* With the tab switch, the navigator always uses two rows: brand, tabs and controls, then the links. */
+.proto-nav-row { flex-wrap: wrap; gap: 0 1rem; padding-top: 0.5rem; }
+.proto-home { order: 1; }
+.proto-nav nav.proto-tabs { order: 2; flex: none; flex-basis: auto; }
+.proto-nav .follow-chip { order: 3; margin-left: auto; }
+.proto-nav .notes-toggle { order: 4; margin-left: 0; }
+.proto-nav .follow-chip[hidden] + .notes-toggle { margin-left: auto; }
+.proto-nav nav[data-tab-nav] { order: 5; flex: none; flex-basis: 100%; }
+.proto-links a { padding: 0.75rem 0.6rem; }

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video for everyone — Frontier quick win</title>
+  <link rel="stylesheet" href="~/css/base.css">
+  <link rel="stylesheet" href="~/css/components.css">
+  <link rel="stylesheet" href="~/css/theme.css">
+</head>
+<body data-tab="qw">
+  <!-- @@include header.html -->
+
+  <main id="main" class="flush">
+    <aside class="proposal" aria-label="About this quick win">
+      <div class="container">
+        <p class="proposal-eyebrow">Quick win 18 of 18 · idea 33</p>
+        <div class="proposal-grid">
+          <div><h2>What we're proposing</h2><p>Switch the Who we are video to a privacy-enhanced or self-hosted player that doesn’t need targeting cookies, and add captions and a transcript.</p></div>
+          <div><h2>Why</h2><p>Anyone who declines marketing cookies (the privacy-preserving choice, and the one we made) sees a grey box saying they must consent to "Targeting Cookies" to play the video. Frontier made the video to introduce itself; at the moment it introduces the cookie banner instead.</p></div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="container qw-page" id="qw18">
+      <div class="page-intro">
+        <p class="area-kind">Quick win 18</p>
+        <h1>Video for everyone</h1>
+        <p class="lead">The Who we are video plays without accepting marketing cookies, with captions and a transcript.</p>
+      </div>
+
+      <!-- QW18 (R77) -->
+      <div class="compare">
+        <section class="compare-col is-today" aria-labelledby="qw18-today">
+          <h2 class="compare-label" id="qw18-today">Today</h2>
+          <div class="compare-frame">
+            <p class="frame-kicker">Who we are</p>
+            <div class="video-blocked"><p>You must consent to the ‘Targeting Cookies’ category to be able to play videos in our site. Click on the link below to change your settings.</p><span class="mock-cta">Cookie settings</span></div>
+          </div>
+        </section>
+        <section class="compare-col is-proposed" aria-labelledby="qw18-proposed">
+          <h2 class="compare-label" id="qw18-proposed">Proposed</h2>
+          <div class="compare-frame">
+            <p class="frame-kicker">Who we are</p>
+            <div class="video-frame" id="qwv">
+              <div class="wf-placeholder ratio-16-9">Video</div>
+              <button type="button" class="video-play" id="qwv-play" aria-label="Play video: From data to decisions">▶</button>
+              <p class="video-state" id="qwv-state" hidden>Playing [sample] · Captions on</p>
+            </div>
+            <p class="small"><b>From data to decisions, we help clients stay ahead.</b> Explore what makes Frontier unique.</p>
+            <div class="accordion"><div class="accordion-item"><button type="button" class="accordion-title">Read the transcript <span class="accordion-icon" aria-hidden="true">▾</span></button><div class="accordion-content"><p class="small">[Transcript of the video.]</p></div></div></div>
+          </div>
+        </section>
+      </div>
+      <p class="wf-note" data-note="1"><span class="wf-note-label">Behaviour</span>Play works here, with no cookie prompt; the transcript opens below.</p>
+
+    </div>
+  </main>
+
+  <!-- @@include footer.html -->
+  <script src="~/js/wireframe-core.js"></script>
+  <script src="~/js/data.js"></script>
+  <script src="~/js/wireframe.js"></script>
+  <script src="~/js/photos.js"></script>
+</body>
+</html>

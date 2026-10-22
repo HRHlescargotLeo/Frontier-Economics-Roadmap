@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dated, filterable case studies — Frontier quick win</title>
+  <link rel="stylesheet" href="~/css/base.css">
+  <link rel="stylesheet" href="~/css/components.css">
+  <link rel="stylesheet" href="~/css/theme.css">
+</head>
+<body data-tab="qw">
+  <!-- @@include header.html -->
+
+  <main id="main" class="flush">
+    <aside class="proposal" aria-label="About this quick win">
+      <div class="container">
+        <p class="proposal-eyebrow">Quick win 7 of 18 · idea 10</p>
+        <div class="proposal-grid">
+          <div><h2>What we're proposing</h2><p>Show the year on each case study card, add a filter by sector and expertise, and sort newest first. Filtered views get their own address so they can be shared. This is the light version of the credentials library in "Proof, not prose".</p></div>
+          <div><h2>Why</h2><p>The case study list runs to around 90 entries across six pages, with no dates and no filters. A reader can’t tell the Heathrow work from the Vodafone work in age, and has to page through everything to find the energy examples.</p></div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="container qw-page" id="qw07">
+      <div class="page-intro">
+        <p class="area-kind">Quick win 7</p>
+        <h1>Dated, filterable case studies</h1>
+        <p class="lead">A year on every case study, a sector filter and newest first.</p>
+      </div>
+
+      <!-- QW7 (R66) -->
+      <div class="compare">
+        <section class="compare-col is-today" aria-labelledby="qw07-today">
+          <h2 class="compare-label" id="qw07-today">Today</h2>
+          <div class="compare-frame">
+            <p class="frame-kicker">Case studies, page 1 of 6</p>
+            <article class="result-card"><p class="result-meta"><span class="badge">Communications | Competition</span></p><h3><a href="#">Vodafone and Three UK: Clearing a complex merger through efficiency-based arguments</a></h3></article><article class="result-card"><p class="result-meta"><span class="badge">Public Policy</span></p><h3><a href="#">Decarbonising the food sector</a></h3></article><article class="result-card"><p class="result-meta"><span class="badge">Energy</span></p><h3><a href="#">Expert testimony in investor-state disputes</a></h3></article><article class="result-card"><p class="result-meta"><span class="badge">Transport</span></p><h3><a href="#">Decarbonising transport in France</a></h3></article><article class="result-card"><p class="result-meta"><span class="badge">Transport</span></p><h3><a href="#">Congestion at Heathrow: assessing the impact on ticket prices</a></h3></article>
+            <p class="muted small">15 per page, no dates, no filters.</p>
+          </div>
+        </section>
+        <section class="compare-col is-proposed" aria-labelledby="qw07-proposed">
+          <h2 class="compare-label" id="qw07-proposed">Proposed</h2>
+          <div class="compare-frame">
+            <p class="frame-kicker">Case studies</p>
+            <div class="chip-row" id="qwc-chips" role="group" aria-label="Filter by sector"></div>
+            <div class="results-bar"><p class="result-count" id="qwc-count" aria-live="polite" style="margin:0"></p><div class="field"><label for="qwc-sort">Sort</label><select id="qwc-sort"><option value="new">Newest first</option><option value="old">Oldest first</option></select></div></div>
+            <div id="qwc-list"></div>
+          </div>
+        </section>
+      </div>
+      <p class="wf-note" data-note="1"><span class="wf-note-label">Behaviour</span>Try the Energy chip, then sort oldest first. Years shown here are illustrative.</p>
+
+    </div>
+  </main>
+
+  <!-- @@include footer.html -->
+  <script src="~/js/wireframe-core.js"></script>
+  <script src="~/js/data.js"></script>
+  <script src="~/js/wireframe.js"></script>
+  <script src="~/js/photos.js"></script>
+</body>
+</html>

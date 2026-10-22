@@ -2,7 +2,7 @@
    wireframe.js — Frontier Economics prototype behaviour (V1, greyscale)
 
    Loaded after wireframe-core.js (flyouts, accordions, tabs, carousels,
-   modals) and data.js (sample data). Everything is driven by ids and data
+   modals) and data.js (content). Everything is driven by ids and data
    attributes on the pages, so no page carries its own script.
    ========================================================================== */
 
@@ -107,19 +107,25 @@
   /* --- Prototype navigator: current item and previous / next (R01) -------- */
   function initProtoNav() {
     var file = currentFile().replace('.html', '') || 'index';
-    var links = $all('.proto-links a[data-proto]');
+    var tab = document.body.getAttribute('data-tab') === 'qw' ? 'qw' : 'concepts';
+    $all('[data-tab-nav]').forEach(function (n) { n.hidden = n.getAttribute('data-tab-nav') !== tab; });
+    $all('[data-tab-only]').forEach(function (n) { n.hidden = n.getAttribute('data-tab-only') !== tab; });
+    $all('[data-tab-link]').forEach(function (a) {
+      if (a.getAttribute('data-tab-link') === tab) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+    });
+    var links = $all('[data-tab-nav="' + tab + '"] .proto-links a[data-proto]');
     var index = -1;
     links.forEach(function (a, i) {
       if (a.getAttribute('data-proto').split(' ').indexOf(file) !== -1) { a.setAttribute('aria-current', 'page'); index = i; }
     });
-    var current = $('.proto-links a[aria-current]');
-    if (current && window.innerWidth < 1024) {
+    var current = $('[data-tab-nav="' + tab + '"] .proto-links a[aria-current]');
+    if (current && window.innerWidth < 1280) {
       var list = current.closest('.proto-links');
       if (list) list.scrollLeft = current.offsetLeft - 16;
     }
     var pager = $('[data-proto-pager]');
     if (!pager || index < 0) return;
-    function label(a) { return a.textContent.replace(/\s+/g, ' ').trim(); }
+    function label(a) { return a.getAttribute('data-label') || a.textContent.replace(/\s+/g, ' ').trim(); }
     var html = '';
     if (index > 0) html += '<a class="prev" href="' + links[index - 1].getAttribute('href') + '"><span class="wf-meta">Previous</span>' + esc(label(links[index - 1])) + '</a>';
     else html += '<span></span>';
@@ -977,6 +983,90 @@
     $('#lib-follow').innerHTML = followButton('area-energy', 'Energy', 'Sector');
   }
 
+
+  /* ======================================================================
+     Quick wins (R60-R77). Each demo is self-contained.
+     ====================================================================== */
+  var QW_CASES = [
+    { t: 'Vodafone and Three UK: Clearing a complex merger through efficiency-based arguments', s: 'Communications', y: 2025 },
+    { t: 'Decarbonising the food sector', s: 'Public Policy', y: 2025 },
+    { t: 'Expert testimony in investor-state disputes', s: 'Energy', y: 2024 },
+    { t: 'Decarbonising transport in France', s: 'Transport', y: 2024 },
+    { t: 'How our tool models the optimal path to net zero', s: 'Energy', y: 2025 },
+    { t: 'Uncovering the scale of black market gambling in Great Britain', s: 'Public Policy', y: 2024 },
+    { t: 'Open Banking: connecting retail and banking data', s: 'Financial Services', y: 2022 },
+    { t: 'Congestion at Heathrow: assessing the impact on ticket prices', s: 'Transport', y: 2019 },
+    { t: 'Energy - Paving the way for high power fast-charging in Germany', s: 'Energy', y: 2021 },
+    { t: 'The decline of cash', s: 'Financial Services', y: 2020 }
+  ];
+  function initQwCases() {
+    var host = $('#qwc-list');
+    if (!host) return;
+    var sector = 'All', sort = 'new';
+    var sectors = ['All'];
+    QW_CASES.forEach(function (c) { if (sectors.indexOf(c.s) === -1) sectors.push(c.s); });
+    $('#qwc-chips').innerHTML = sectors.map(function (x) { return '<button type="button" class="chip" data-qwc="' + esc(x) + '" aria-pressed="' + (x === 'All') + '">' + esc(x) + '</button>'; }).join('');
+    function render() {
+      var list = QW_CASES.filter(function (c) { return sector === 'All' || c.s === sector; })
+        .sort(function (a, b) { return sort === 'new' ? b.y - a.y : a.y - b.y; });
+      $('#qwc-count').textContent = list.length + (list.length === 1 ? ' case study' : ' case studies');
+      host.innerHTML = list.map(function (c) {
+        return '<article class="result-card"><p class="result-meta"><span class="badge">' + esc(c.s) + '</span> <span>' + c.y + ' [sample]</span></p><h3><a href="#">' + esc(c.t) + '</a></h3></article>';
+      }).join('');
+    }
+    $('#qwc-chips').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-qwc]');
+      if (!b) return;
+      sector = b.getAttribute('data-qwc');
+      $all('[data-qwc]').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      render();
+    });
+    $('#qwc-sort').addEventListener('change', function () { sort = $('#qwc-sort').value; render(); });
+    render();
+  }
+
+  function initQwFeature() {
+    var box = $('#qwf-feature');
+    if (!box) return;
+    var states = {
+      before: { badge: 'Opinion', title: 'North Sea oil and gas: tough trade-offs facing UK policymakers', date: 'April 2026', note: 'Chosen by an editor, featured until [end date].' },
+      after: { badge: 'Energy', title: 'Datacentre connections: babies and bathwater?', date: 'August 2026', note: 'The end date has passed, so the newest article is featured until an editor picks another.' }
+    };
+    function show(k) {
+      var st = states[k];
+      box.innerHTML = '<span class="badge">' + esc(st.badge) + '</span><h3>' + esc(st.title) + '</h3><p class="small muted">' + esc(st.date) + '</p>';
+      $('#qwf-note').textContent = st.note;
+      $all('[data-qwf]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-qwf') === k ? 'true' : 'false'); });
+    }
+    $all('[data-qwf]').forEach(function (b) { b.addEventListener('click', function () { show(b.getAttribute('data-qwf')); }); });
+    show('before');
+  }
+
+  function initQwSignup() {
+    var form = $('#qw-signup');
+    if (!form) return;
+    clearErrorsOnInput(form);
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!validateForm(form)) return;
+      $('#qws-addr').textContent = $('#qws-email').value.trim();
+      form.hidden = true;
+      $('#qws-done').hidden = false;
+      $('#qws-done').focus();
+    });
+  }
+
+  function initQwVideo() {
+    var b = $('#qwv-play');
+    if (!b) return;
+    b.addEventListener('click', function () {
+      var on = $('#qwv-state').hidden;
+      $('#qwv-state').hidden = !on;
+      b.textContent = on ? '❚❚' : '▶';
+      b.setAttribute('aria-label', on ? 'Pause video' : 'Play video: From data to decisions');
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     initHeaderHeight();
     initNotes();
@@ -999,6 +1089,10 @@
     initSubscribe();
     initEvents();
     initLibrary();
+    initQwCases();
+    initQwFeature();
+    initQwSignup();
+    initQwVideo();
     initFollow();
   });
 })();

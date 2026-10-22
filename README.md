@@ -1,12 +1,11 @@
 # Frontier Economics website roadmap — prototypes
 
-Clickable prototypes of five improvements to frontier-economics.com, prepared by ClerksWell.
+Clickable prototypes of improvements to frontier-economics.com, in two tabs: five big improvements and eighteen quick wins.
 
-- **Phase:** 3, designed prototypes (version 2, 1 October 2026). Version 1 was greyscale.
 - **Live:** https://hrhlescargotleo.github.io/Frontier-Economics-Roadmap/
 - **Scope boundary:** nothing here redesigns the FE Facelift components (homepage banner, featured items, accordion, image and text, people profile, people directory). The prototypes link to them instead.
 
-## The five prototypes
+## Big improvements (tab 1)
 
 1. **Talk to the right person** — `pages/contact.html`, `pages/expertise.html?id=energy|competition`
 2. **Find any piece of Frontier thinking** — `pages/insights.html`, `pages/search.html`, `pages/article.html`
@@ -14,7 +13,11 @@ Clickable prototypes of five improvements to frontier-economics.com, prepared by
 4. **A home for each big question** — `pages/topics.html`, `pages/topic.html?id=north-sea`, `pages/report.html`, `pages/model.html?id=comet`
 5. **Stay close to Frontier** — `pages/subscribe.html`, `pages/events.html`
 
-Requirements (R-numbers mapped to the phase 1 idea numbers) are in `requirements/requirements.md`. New components are shown once in `modules/library.html`.
+## Quick wins (tab 2)
+
+`quick-wins.html` is the overview; each quick win is a standalone page in `qw/` (QW1 to QW18), mostly showing Today next to Proposed.
+
+Requirements (R-numbers mapped to the idea numbers in the opportunities review) are in `requirements/requirements.md`. New components are shown once in `modules/library.html`.
 
 ## Building
 
@@ -30,7 +33,7 @@ Settings → Pages → Build and deployment → Source: **Deploy from a branch**
 
 ## Design layer
 
-All structure lives in `css/base.css` and `css/components.css`. Frontier's look is applied entirely in `css/theme.css`, using the phase 1 design system tokens: delete that file (and `js/photos.js`) and the pack returns to the greyscale version 1. Oswald and Roboto Condensed stand in for Frontier's licensed display and label faces (Steelfish / Knockout); Roboto is the real body face.
+All structure lives in `css/base.css` and `css/components.css`. Frontier's look is applied entirely in `css/theme.css`, using the design system tokens: delete that file (and `js/photos.js`) and the pack returns to the greyscale version 1. Oswald and Roboto Condensed stand in for Frontier's licensed display and label faces (Steelfish / Knockout); Roboto is the real body face.
 
 ## Photography
 

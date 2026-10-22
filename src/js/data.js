@@ -1,5 +1,5 @@
 /* ==========================================================================
-   data.js — sample data for the Frontier Economics prototypes
+   data.js — content for the Frontier Economics prototypes
 
    Titles, authors, roles and September–January dates are taken from
    frontier-economics.com as seen on 1 October 2026. Dates for older items,

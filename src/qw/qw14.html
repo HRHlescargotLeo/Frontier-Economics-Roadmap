@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keep the featured article current — Frontier quick win</title>
+  <link rel="stylesheet" href="~/css/base.css">
+  <link rel="stylesheet" href="~/css/components.css">
+  <link rel="stylesheet" href="~/css/theme.css">
+</head>
+<body data-tab="qw">
+  <!-- @@include header.html -->
+
+  <main id="main" class="flush">
+    <aside class="proposal" aria-label="About this quick win">
+      <div class="container">
+        <p class="proposal-eyebrow">Quick win 14 of 18 · idea 21</p>
+        <div class="proposal-grid">
+          <div><h2>What we're proposing</h2><p>Give the featured slot at the top of Articles an end date. When it passes, the slot shows the newest article automatically until an editor picks another.</p></div>
+          <div><h2>Why</h2><p>The Articles page currently features an April 2026 opinion piece above newer articles from May to August. It was the right choice when it was made; nobody has had a reason to revisit it since, which is exactly the problem an end date solves.</p></div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="container qw-page" id="qw14">
+      <div class="page-intro">
+        <p class="area-kind">Quick win 14</p>
+        <h1>Keep the featured article current</h1>
+        <p class="lead">A featured slot with an end date that falls back to the newest article.</p>
+      </div>
+
+      <!-- QW14 (R73) -->
+      <div class="compare">
+        <section class="compare-col is-today" aria-labelledby="qw14-today">
+          <h2 class="compare-label" id="qw14-today">Today</h2>
+          <div class="compare-frame">
+            <p class="frame-kicker">Articles</p>
+            <div class="featured-mock"><span class="badge">Opinion</span><h3>North Sea oil and gas: tough trade-offs facing UK policymakers</h3><p class="small muted">April 2026</p></div>
+            <article class="result-card"><p class="result-meta"><span class="badge">Energy</span> <span>August 2026</span></p><h3><a href="#">Datacentre connections: babies and bathwater?</a></h3></article><article class="result-card"><p class="result-meta"><span class="badge">Competition</span> <span>June 2026</span></p><h3><a href="#">AI disputes: moving beyond IP</a></h3></article>
+          </div>
+        </section>
+        <section class="compare-col is-proposed" aria-labelledby="qw14-proposed">
+          <h2 class="compare-label" id="qw14-proposed">Proposed</h2>
+          <div class="compare-frame">
+            <p class="frame-kicker">Articles</p>
+            <div class="seg" role="group" aria-label="Simulate the date"><button type="button" data-qwf="before" aria-pressed="true">Before the end date</button><button type="button" data-qwf="after" aria-pressed="false">After the end date</button></div>
+            <div class="featured-mock" id="qwf-feature" style="margin-top:1rem"></div>
+            <p class="muted small" id="qwf-note"></p>
+          </div>
+        </section>
+      </div>
+      <p class="wf-note" data-note="1"><span class="wf-note-label">Behaviour</span>Switch between the two states to see the fallback. The editor sets the end date when choosing a featured article.</p>
+
+    </div>
+  </main>
+
+  <!-- @@include footer.html -->
+  <script src="~/js/wireframe-core.js"></script>
+  <script src="~/js/data.js"></script>
+  <script src="~/js/wireframe.js"></script>
+  <script src="~/js/photos.js"></script>
+</body>
+</html>

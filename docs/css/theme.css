@@ -3,7 +3,7 @@
 
    Everything visual lives here. Delete this file and the pack returns to the
    greyscale V1 prototypes; base.css, components.css and every page are
-   untouched. Values come from the phase 1 design system, measured from
+   untouched. Values come from the design system, measured from
    frontier-economics.com on 1 October 2026, with colour names from the 2023
    Visual Brand Guidelines.
 
@@ -379,3 +379,49 @@ header.sticky.proto-nav { background: var(--fe-espresso); border-bottom: 0; }
 .office-list { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
 .option-card input { top: 1.35rem; }
 .hub-hero h1 { font-size: clamp(2.4rem, 9.5vw, 7.5rem); overflow-wrap: anywhere; }
+
+/* --- Two tabs and quick wins ----------------------------------------------- */
+.proto-tabs a { border: 1px solid #6B645E; border-radius: 0; color: var(--fe-warm); font-family: var(--fe-label); letter-spacing: 1px; text-transform: uppercase; font-weight: 500; text-decoration: none; }
+.proto-tabs a:hover { color: var(--fe-paper); border-color: var(--fe-paper); }
+.proto-tabs a[aria-current] { background: var(--fe-red); border-color: var(--fe-red); color: var(--fe-paper); }
+.qw-links .n { border-radius: 0; }
+.hub-tabs a { border: 1px solid #6B645E; border-radius: 0; color: var(--fe-paper); text-decoration: none; }
+.hub-tabs a b { font-family: var(--fe-display); font-weight: 400; text-transform: uppercase; font-size: 1.5rem; }
+.hub-tabs a span { color: var(--fe-warm); font-family: var(--fe-label); letter-spacing: 0.5px; }
+.hub-tabs a[aria-current] { border: 0; border-top: 4px solid var(--fe-red); background: rgba(254, 254, 254, 0.08); }
+.hub-tabs a:hover { border-color: var(--fe-paper); color: var(--fe-paper); }
+.qw-card { border: 0; border-top: 4px solid var(--fe-ink); border-radius: 0; background: var(--fe-soft); padding: 1.25rem 1.25rem 1.5rem; }
+.qw-card:hover { border-top-color: var(--fe-red); }
+.qw-card h3 { font-family: var(--fe-display); font-weight: 400; text-transform: uppercase; font-size: 1.5rem; line-height: 1.05; }
+.qw-card h3 a { text-decoration: none; }
+.qw-num { border: 0; border-radius: 0; background: var(--fe-red); color: var(--fe-paper); font-family: var(--fe-display); font-weight: 500; letter-spacing: 0.5px; padding: 0.2rem 0.5rem; }
+.compare-label { font-family: var(--fe-display); font-weight: 500; font-size: 1.25rem; letter-spacing: 0.02em; }
+.is-today .compare-label { color: var(--wf-text-muted); }
+.is-proposed .compare-label { color: var(--fe-red); }
+.compare-frame { border: 0; border-top: 4px solid var(--fe-warm); background: var(--fe-paper); box-shadow: 0 0 0 1px var(--fe-line); border-radius: 0; }
+.is-proposed .compare-frame { border-top-color: var(--fe-red); box-shadow: 0 0 0 1px var(--fe-line); }
+.frame-kicker { font-family: var(--fe-label); letter-spacing: 1px; color: var(--wf-text-muted); }
+.frame-h { font-family: var(--fe-display); text-transform: uppercase; font-size: 1.875rem; line-height: 1; }
+.mock-office { border-bottom-color: var(--fe-line); }
+.mock-office b { font-family: var(--fe-display); font-weight: 400; font-size: 1.25rem; }
+.mock-cta, .mock-caps { font-family: var(--fe-label); letter-spacing: 1px; font-weight: 500; }
+.mock-icon { border-radius: 50%; width: 2.5rem; height: 2.5rem; justify-content: center; align-items: center; padding: 0; font-size: 0; position: relative; border-color: var(--fe-ink); }
+.mock-icon::after { font-size: 0.75rem; font-family: var(--fe-label); font-weight: 600; content: 'f'; }
+.mock-icon:nth-child(2)::after { content: 'X'; }
+.mock-icon:nth-child(3)::after { content: 'in'; }
+.route-list li { border: 0; border-top: 2px solid var(--fe-ink); background: var(--fe-soft); border-radius: 0; }
+.route-list b { font-family: var(--fe-display); font-weight: 400; text-transform: uppercase; font-size: 1.125rem; }
+.auth-mock { border-left-color: var(--fe-ink); }
+.auth-mock b { font-family: var(--fe-display); font-weight: 400; font-size: 1.25rem; }
+.code-mock { background: var(--fe-espresso); color: #EDE8E3; border: 0; font-family: 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; }
+.featured-mock { border: 0; border-top: 4px solid var(--fe-ink); background: var(--fe-turquoise); }
+.featured-mock h3 { font-weight: 400; font-size: 1.375rem; }
+.video-blocked { background: var(--fe-soft); border: 0; border-top: 4px solid var(--fe-warm); }
+.video-play { border: 0; border-radius: 0; background: var(--fe-red); color: var(--fe-paper); }
+.video-play:hover { background: var(--fe-ink); }
+.video-state { font-family: var(--fe-label); letter-spacing: 1px; text-transform: uppercase; background: var(--fe-ink); color: var(--fe-paper); }
+.accordion { border: 0; border-top: 2px solid var(--fe-ink); border-radius: 0; }
+.accordion-title { background: var(--fe-soft); font-family: var(--fe-label); letter-spacing: 1px; text-transform: uppercase; font-size: 0.875rem; }
+.qw-signup { margin: 0; }
+.qw-signup .check { color: var(--fe-warm); font-weight: 400; }
+.qw-page .page-intro h1 { font-size: clamp(2.25rem, 4.2vw, 3.5rem); max-width: 22ch; }
