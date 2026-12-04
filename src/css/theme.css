@@ -425,3 +425,34 @@ header.sticky.proto-nav { background: var(--fe-espresso); border-bottom: 0; }
 .qw-signup { margin: 0; }
 .qw-signup .check { color: var(--fe-warm); font-weight: 400; }
 .qw-page .page-intro h1 { font-size: clamp(2.25rem, 4.2vw, 3.5rem); max-width: 22ch; }
+
+/* ---- Prototypes 6 and 7, people directory project, QW19 and QW20 ---- */
+.proto-sep { border-left-color: rgba(255,255,255,0.35); }
+.strat-grid li { background: var(--fe-soft); border-top-color: var(--fe-ink); }
+.strat-grid li:nth-child(1) { background: var(--fe-greysky); }
+.strat-grid li:nth-child(2) { background: #E2F2F2; }
+.strat-grid li:nth-child(3) { background: #ECEDDB; }
+.strat-grid h3 { font-family: var(--fe-display); font-weight: 400; text-transform: uppercase; font-size: 1.25rem; line-height: 1.15; }
+.proto-card.is-project { border-top-color: var(--fe-red); }
+.ask-answer { border: 0; border-top: 4px solid var(--fe-ink); background: var(--fe-soft); border-radius: 0; }
+.ask-answer h2 { font-family: var(--fe-body); font-weight: 400; font-size: 1.75rem; line-height: 1.2; }
+.ask-answer.is-refusal, .ask-answer.is-nomatch { border-top-color: var(--fe-red); }
+.ask-label { color: var(--fe-red); font-family: var(--fe-label); font-weight: 500; }
+.cite { color: var(--fe-red); font-weight: 700; }
+.ask-check { border-left-color: var(--fe-red); }
+.ask-steps li { background: var(--fe-greysky); border-top: 4px solid var(--fe-ink); }
+.art-ask { background: var(--fe-greysky); border-radius: 0; border-top: 4px solid var(--fe-ink); }
+.art-ask h2 { font-family: var(--fe-display); font-weight: 400; text-transform: uppercase; font-size: 1.5rem; }
+.dash-tiles li { border: 0; border-top: 4px solid var(--fe-ink); background: var(--fe-soft); border-radius: 0; }
+.dash-k { font-family: var(--fe-display); font-weight: 400; font-size: 2.25rem; }
+.bar-track { background: var(--fe-greysky); }
+.bar-fill { background: var(--fe-peacock); }
+.dash-table th { font-family: var(--fe-label); text-transform: uppercase; letter-spacing: 0.04em; color: var(--fe-ink); border-bottom: 2px solid var(--fe-ink); }
+.tag.is-alert { color: var(--fe-red); font-weight: 700; }
+.mail-mock { background: var(--fe-paper); border-color: var(--fe-line); }
+.enq-record { background: var(--fe-greysky); }
+[data-tab-nav="concepts"] .proto-links { gap: 0; }
+[data-tab-nav="concepts"] .proto-links a { padding-left: 0.45rem; padding-right: 0.45rem; font-size: 0.8125rem; }
+.ask-people .wf-placeholder.avatar { width: 64px; font-size: 1rem; }
+.journey-list li { background: var(--fe-soft); border-left: 4px solid var(--fe-peacock); }
+.journey-list span { border-color: var(--fe-line); }

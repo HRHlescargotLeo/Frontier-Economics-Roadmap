@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ask Frontier — Frontier prototype</title>
+  <link rel="stylesheet" href="~/css/base.css">
+  <link rel="stylesheet" href="~/css/components.css">
+  <link rel="stylesheet" href="~/css/theme.css">
+</head>
+<body>
+  <!-- @@include header.html -->
+
+  <main id="main" class="flush">
+    <aside class="proposal" aria-label="About this prototype">
+      <div class="container">
+        <p class="proposal-eyebrow">Prototype 6 of 7 · Ask Frontier · ideas 44, 45</p>
+        <div class="proposal-grid">
+          <div><h2>What we're proposing</h2><p>A visitor types a question in their own words and gets a short answer written by AI from Frontier's published work and nothing else. Every sentence points to the article, report or case study it came from, the answer names the people to talk to, and it says plainly when Frontier hasn't published on the question rather than guessing. The same thing works on a single long read, as "Ask about this article".</p></div>
+          <div><h2>Why</h2><p>Frontier publishes a lot (around 480 articles alone), but a reader has to know what to look for, and site search for "hydrogen" returns 147 undated results. People increasingly expect to ask a question and get an answer. This turns the archive into something a client can query, and the routes to an expert make it a source of enquiries rather than a dead end. Your strategy treats AI as something to pilot with clear measures and human oversight, and this is built to be piloted that way.</p></div>
+        </div>
+        <p class="proposal-foot"><b>Digital strategy:</b> Build visibility and authority (expertise discovery, thought leadership) · AI use case: expert and capability discovery · Suggested pilot measures: questions answered, sources opened, enquiries started</p>
+      </div>
+    </aside>
+
+    <div class="container" id="ask">
+      <div class="page-intro">
+        <ol class="crumbs"><li><a href="#">Home</a></li><li><a href="~/pages/insights.html">News &amp; insights</a></li><li>Ask Frontier</li></ol>
+        <h1>Ask Frontier</h1>
+        <p class="lead">Ask a question about any subject we work on. You'll get a short answer drawn only from what Frontier has published, with links to the pieces it came from and the people to talk to.</p>
+      </div>
+
+      <form id="ask-form" class="ask-form" novalidate role="search" aria-label="Ask Frontier">
+        <div class="field">
+          <label for="ask-q">Your question</label>
+          <div class="ask-row">
+            <input type="search" id="ask-q" autocomplete="off" placeholder="For example: would more North Sea drilling lower energy bills?">
+            <button type="submit" class="btn">Ask</button>
+          </div>
+          <p class="field-error" hidden>Type a question first</p>
+        </div>
+        <div class="ask-suggest">
+          <p class="h-small">Questions people ask</p>
+          <div class="chip-row">
+            <button type="button" class="chip" data-ask-q="Would more North Sea production lower UK energy prices?">Would more North Sea production lower UK energy prices?</button>
+            <button type="button" class="chip" data-ask-q="How are merger benefits assessed in Europe?">How are merger benefits assessed in Europe?</button>
+            <button type="button" class="chip" data-ask-q="What could a supervisory approach to water regulation look like?">What could a supervisory approach to water regulation look like?</button>
+            <button type="button" class="chip" data-ask-q="How should the UK regulate AI?">How should the UK regulate AI?</button>
+          </div>
+        </div>
+        <p class="wf-note" data-note="1"><span class="wf-note-label">Behaviour</span>Answers are generated from an index of Frontier's published pages only (articles, news, reports, case studies, Frontier Focus). Nothing from the wider web, and nothing unpublished. Try the North Sea question for a full answer; the others show the structure with the answer text left as a placeholder. Try "Should I invest in gas?" or "port congestion" to see how it handles advice and questions it can't answer.</p>
+      </form>
+
+      <p class="ask-status" id="ask-status" role="status" aria-live="polite" hidden></p>
+      <div id="ask-out" class="ask-out" aria-live="polite" hidden></div>
+
+      <p class="wf-note" data-note="2"><span class="wf-note-label">Behaviour</span>Each answer is short (three paragraphs at most), cites every claim, lists the people whose work it draws on and offers a route to ask them directly. "Was this useful?" feeds a review queue so the team can see weak answers and the questions people ask that Frontier hasn't covered, which is useful content planning in its own right.</p>
+      <p class="wf-note query" data-note="3"><span class="wf-note-label">Question for Frontier</span>Who should review answers during the pilot, and which subjects (live disputes, client-sensitive work) should be kept out of the index altogether?</p>
+      <p class="wf-note query" data-note="4"><span class="wf-note-label">Question for Frontier</span>Is there an approved AI provider and data policy we should work within? The pilot can run with answers logged and reviewed before anything is promoted more widely.</p>
+
+      <section class="ask-how" aria-labelledby="ask-how-h">
+        <h2 id="ask-how-h">How Ask Frontier works</h2>
+        <ol class="ask-steps">
+          <li><b>Only Frontier's published work.</b> Answers come from articles, reports, news and case studies on this site, and say when nothing fits.</li>
+          <li><b>Every point has a source.</b> Numbered links show where each sentence came from, so you can read the reasoning in full.</li>
+          <li><b>A person is one click away.</b> Each answer names the people whose work it draws on and how to reach them.</li>
+          <li><b>Not advice.</b> It summarises what we've published. For your own situation, talk to the team.</li>
+        </ol>
+      </section>
+    </div>
+  </main>
+
+  <!-- @@include footer.html -->
+  <script src="~/js/wireframe-core.js"></script>
+  <script src="~/js/data.js"></script>
+  <script src="~/js/wireframe.js"></script>
+  <script src="~/js/strategy.js"></script>
+  <script src="~/js/photos.js"></script>
+</body>
+</html>

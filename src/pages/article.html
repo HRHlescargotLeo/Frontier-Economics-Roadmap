@@ -14,11 +14,12 @@
   <main id="main" class="flush">
     <aside class="proposal" aria-label="About this prototype">
       <div class="container">
-        <p class="proposal-eyebrow">Prototype 2 of 5 · Article page · ideas 18, 19, 20, 22</p>
+        <p class="proposal-eyebrow">Prototype 2 of 7 · Article page · ideas 18, 19, 20, 22</p>
         <div class="proposal-grid">
           <div><h2>What we're proposing</h2><p>The article page with the basics added: the date, reading time and type under the title, a short key findings box for readers who won't get to the end, proper download buttons for the reports behind the piece, and sharing that starts with LinkedIn and includes Copy link. Article and author details are also described in structured data for search engines and AI tools.</p></div>
           <div><h2>Why</h2><p>The live North Sea article shows no date anywhere on the page; you only see one on the listing card. For commentary on a fast-moving policy debate that matters, and it matters more for the older pieces search turns up. The two reports behind it are linked inline as PDFs, sharing leads with Facebook, and the page tells search engines it is a "website" rather than an article by Frontier's Chair.</p></div>
         </div>
+        <p class="proposal-foot"><b>Digital strategy:</b> Build visibility and authority (technical SEO, treat publication as the start of distribution) · Scorecard: priority search visibility</p>
       </div>
     </aside>
 
@@ -59,7 +60,7 @@
             <h2>Read the reports</h2>
             <ul class="downloads">
               <li><a href="~/pages/report.html"><span class="file-ico">PDF</span><span><b>Part one: prices and resilience</b><br><span class="small muted">April 2026 · PDF [size]</span></span></a></li>
-              <li><a href="~/pages/report.html"><span class="file-ico">PDF</span><span><b>Part two: What are the broader impacts of a more supportive North Sea oil and gas environment?</b><br><span class="small muted">May 2026 [sample date] · PDF [size]</span></span></a></li>
+              <li><a href="~/pages/report.html"><span class="file-ico">PDF</span><span><b>Part two: What are the broader impacts of a more supportive North Sea oil and gas environment?</b><br><span class="small muted">May 2026 · PDF [size]</span></span></a></li>
             </ul>
           </div>
 
@@ -78,6 +79,24 @@
             <a class="btn btn-secondary btn-sm" href="#">X</a>
           </div>
           <p class="wf-note" data-note="2"><span class="wf-note-label">Behaviour</span>The page carries Article structured data (headline, author, date published and modified, topic) and og:type "article", so search engines and AI answers attribute it to Sharon White and Frontier with the right date.</p>
+
+          <!-- Ask about this article (prototype 6, R81) -->
+          <section class="art-ask" id="art-ask" aria-labelledby="art-ask-h" data-full-only>
+            <h2 id="art-ask-h">Ask about this article</h2>
+            <p class="small muted">A short answer drawn only from this piece. Part of prototype 6, Ask Frontier.</p>
+            <form class="ask-row" novalidate>
+              <label class="visually-hidden" for="art-ask-q">Your question about this article</label>
+              <input type="search" id="art-ask-q" autocomplete="off" placeholder="For example: would it lower bills?">
+              <button type="submit" class="btn btn-sm">Ask</button>
+            </form>
+            <div class="chip-row">
+              <button type="button" class="chip" data-art-q="Would more drilling lower bills?">Would more drilling lower bills?</button>
+              <button type="button" class="chip" data-art-q="What about emissions?">What about emissions?</button>
+              <button type="button" class="chip" data-art-q="What about jobs and tax?">What about jobs and tax?</button>
+            </div>
+            <div class="art-ask-out" id="art-ask-out" aria-live="polite" hidden></div>
+            <p class="wf-note" data-note="3"><span class="wf-note-label">Behaviour</span>Answers come from this article only. A question it doesn't cover offers to ask across everything Frontier has published instead. Part of the Ask Frontier concept, so it is priced with it.</p>
+          </section>
 
           <div data-signup-slot="article"></div>
         </div>
@@ -100,6 +119,7 @@
   <script src="~/js/wireframe-core.js"></script>
   <script src="~/js/data.js"></script>
   <script src="~/js/wireframe.js"></script>
+  <script src="~/js/strategy.js"></script>
   <script src="~/js/photos.js"></script>
 </body>
 </html>

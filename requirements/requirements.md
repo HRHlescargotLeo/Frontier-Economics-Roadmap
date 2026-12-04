@@ -54,7 +54,7 @@ Source: opportunities review (idea numbers in brackets refer to that list). Out 
 - **R54** A compact sign-up module reused at the end of articles and topic hubs. (29)
 
 ## Quick wins tab
-Each quick win is a standalone demo (`qw/qwNN.html`), shown as Today / Proposed where comparison helps. Not demonstrated separately (no visible change, or a process rather than a page): ideas 7 (enquiry tracking), 39 (duplicate URLs and casing), 41 (one H1 per page) and 43 (content ownership).
+Each quick win is a standalone demo (`qw/qwNN.html`), shown as Today / Proposed where comparison helps. Not demonstrated separately (no visible change, or a process rather than a page): ideas 39 (duplicate URLs and casing), 41 (one H1 per page) and 43 (content ownership).
 
 - **R60** QW1 Name the team on every sector and expertise page. (3)
 - **R61** QW2 Contact details at the top of Contact us. (2)
@@ -74,3 +74,24 @@ Each quick win is a standalone demo (`qw/qwNN.html`), shown as Today / Proposed 
 - **R75** QW16 Frontier Focus sign-up. (29)
 - **R76** QW17 A dated newsletter archive. (31)
 - **R77** QW18 Video for everyone. (33)
+- **R78** QW19 Track every enquiry: source page, area, owner and time recorded; counted as a qualified enquiry. (7)
+- **R79** QW20 See what visitors search for: monthly search-term report with no-result searches flagged. (48)
+
+## Added from Frontier's digital strategy
+New ideas: 44 Ask Frontier across published work · 45 Ask about this article · 46 Scorecard dashboard · 47 Enquiries and sign-ups into the CRM with routing · 48 Search-term reporting · 49 People directory build (Facelift design) · 50 Structured expertise record per person.
+Each proposal panel ends with a "Digital strategy" line naming the priority (visibility and authority, client growth infrastructure, evidence-led, simplify) and any 2027 scorecard measure it supports.
+
+## Prototype 6 — Ask Frontier
+- **R80** Question box with suggested questions; answer from Frontier's published pages only, three paragraphs at most, every claim cited; sources, people to talk to, related hub, follow-up questions, "Was this useful?". (44)
+- **R81** "Ask about this article" on long reads, answering from that piece only and offering site-wide Ask otherwise. (45)
+- **R82** Refuses advice on individual decisions; says plainly when nothing published fits and offers the closest pieces and a route to the team. (44)
+- **R83** Labelled as AI throughout; framed as a pilot with review and measures. (44)
+
+## Prototype 7 — Know what's working
+- **R84** Scorecard tiles by period and practice: engaged visits to priority topics, qualified enquiries, answered within one working day, median time to reply, new subscribers, event follow-up. (46)
+- **R85** Engagement by priority topic; site search terms with no-result filter. (46, 48)
+- **R86** Enquiries table (source page, area, owner, status from the CRM) with status filter; journeys that led to enquiries. (7, 47)
+
+## Separate project — Find the right expert
+- **R87** Links to the Facelift people directory and profile designs; no redesign. (49)
+- **R88** "Who can help with…" demo showing matches and the expertise record behind each card. (50)
