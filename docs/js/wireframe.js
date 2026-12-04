@@ -301,7 +301,7 @@
   function resultCard(item) {
     var authors = (item.authors || []).map(function (id) { var p = person(id); return p ? p.name : ''; }).filter(Boolean);
     return '<article class="result-card">' +
-      '<p class="result-meta"><span class="badge">' + esc(item.type) + '</span> <time datetime="' + esc(item.date) + '">' + esc(longDate(item.date)) + '</time>' + (item.sampleDate ? ' <span class="muted small">[sample date]</span>' : '') + '</p>' +
+      '<p class="result-meta"><span class="badge">' + esc(item.type) + '</span> <time datetime="' + esc(item.date) + '">' + esc(longDate(item.date)) + '</time>' + '</p>' +
       '<h3><a href="' + esc(itemUrl(item)) + '">' + esc(item.title) + '</a></h3>' +
       '<p class="result-summary">' + esc(item.summary) + '</p>' +
       '<p class="result-tags">' + tagsFor(item).map(function (t) { return '<span class="tag">' + esc(t) + '</span>'; }).join('') +
@@ -451,7 +451,7 @@
     $('#ex-follow').innerHTML = followButton('area-' + id, a.name, a.kind);
     $('#ex-caps').innerHTML = a.capabilities.map(function (c) { return '<li>' + esc(c) + '</li>'; }).join('');
     $('#ex-team').innerHTML = a.leads.map(function (l) { return personCard(l, { contact: true, area: a.name }); }).join('');
-    $('#ex-team-all').textContent = 'See all ' + a.people + ' people working in ' + a.name.toLowerCase() + ' [sample count]';
+    $('#ex-team-all').textContent = 'See all ' + a.people + ' people working in ' + a.name.toLowerCase();
     $('#ex-enquire').setAttribute('href', 'contact.html?route=new&area=' + encodeURIComponent(a.name));
     $('#ex-team-h').textContent = 'Talk to our ' + a.name.toLowerCase() + ' team';
     var rec = $('#ex-recognition');
@@ -1011,7 +1011,7 @@
         .sort(function (a, b) { return sort === 'new' ? b.y - a.y : a.y - b.y; });
       $('#qwc-count').textContent = list.length + (list.length === 1 ? ' case study' : ' case studies');
       host.innerHTML = list.map(function (c) {
-        return '<article class="result-card"><p class="result-meta"><span class="badge">' + esc(c.s) + '</span> <span>' + c.y + ' [sample]</span></p><h3><a href="#">' + esc(c.t) + '</a></h3></article>';
+        return '<article class="result-card"><p class="result-meta"><span class="badge">' + esc(c.s) + '</span> <span>' + c.y + '</span></p><h3><a href="#">' + esc(c.t) + '</a></h3></article>';
       }).join('');
     }
     $('#qwc-chips').addEventListener('click', function (e) {

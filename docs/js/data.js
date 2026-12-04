@@ -38,9 +38,9 @@ window.FE = (function () {
     'annabelle-ong': { name: 'Annabelle Ong', role: '[Role]', areas: ['Water', 'Regulation'] },
     'ecem-can': { name: 'Ecem Can', role: '[Role]', areas: ['Water', 'Regulation'] },
     'expert-a': { name: '[Testifying expert]', role: '[Executive Director]', areas: ['Dispute Support', 'Finance'], testifying: true,
-      forums: ['[ICSID tribunal]', '[ICC arbitration]'], bio: '[Sample entry: investor–state arbitration and valuation evidence in the energy sector.]' },
+      forums: ['[ICSID tribunal]', '[ICC arbitration]'], bio: '[Investor–state arbitration and valuation evidence in the energy sector.]' },
     'expert-b': { name: '[Testifying expert]', role: '[Director]', areas: ['Competition', 'Dispute Support'], testifying: true,
-      forums: ['Competition Appeal Tribunal'], bio: '[Sample entry: pass-on and damages in collective proceedings.]' }
+      forums: ['Competition Appeal Tribunal'], bio: '[Pass-on and damages in collective proceedings.]' }
   };
 
   /* Leads shown on sector and expertise pages (R15). */
@@ -89,10 +89,10 @@ window.FE = (function () {
     { id: 'north-sea-part-one', type: 'Report', title: '[Part one] Would more North Sea production lower UK energy prices or improve security?', date: '2026-04-14', sectors: ['Energy'], expertise: ['Public Policy'], authors: ['dan-roberts', 'claire-thornhill'], summary: 'Part one of our independent series: prices and resilience.', url: 'report.html', topic: 'north-sea', commissioned: 'Independent Frontier analysis' },
     { id: 'ai-courts', type: 'Article', title: 'The next stage of AI will be litigated in the courts', date: '2026-04-08', sectors: ['Economics of AI'], expertise: ['Competition', 'Dispute Support'], summary: '[Summary of the article, one or two sentences.]' },
     { id: 'green-efficiencies', type: 'Article', title: 'Green efficiencies in merger assessment: what’s in it for consumers?', date: '2026-02-17', sectors: ['Climate Change'], expertise: ['Competition', 'Merger Benefits Unit'], summary: '[Summary of the article, one or two sentences.]' },
-    { id: 'cma-responses', type: 'Consultation response', title: '[Frontier responds to CMA consultations on merger guidance]', date: '2026-02-03', sectors: [], expertise: ['Competition'], summary: '[Sample: summary of the points made, with the response PDF.]', regulator: 'CMA' },
+    { id: 'cma-responses', type: 'Consultation response', title: '[Frontier responds to CMA consultations on merger guidance]', date: '2026-02-03', sectors: [], expertise: ['Competition'], summary: '[Summary of the points made, with the response PDF.]', regulator: 'CMA' },
     { id: 'litigation-2025', type: 'Article', title: 'UK competition litigation: the cases that shaped 2025 – and what’s next', date: '2026-01-20', sectors: [], expertise: ['Competition', 'Dispute Support'], authors: ['jon-adlard'], summary: '[Summary of the article, one or two sentences.]' },
     { id: 'fuels-future', type: 'Event', title: 'Fuels of the Future', date: '2026-01-19', sectors: ['Energy'], expertise: [], summary: 'Berlin.' },
-    { id: 'ofgem-response', type: 'Consultation response', title: '[Response to Ofgem consultation on network price controls]', date: '2025-11-12', sectors: ['Energy'], expertise: ['Regulation'], summary: '[Sample entry.]', regulator: 'Ofgem' },
+    { id: 'ofgem-response', type: 'Consultation response', title: '[Response to Ofgem consultation on network price controls]', date: '2025-11-12', sectors: ['Energy'], expertise: ['Regulation'], summary: '[Summary of the response.]', regulator: 'Ofgem' },
     { id: 'cunliffe-supervisory', type: 'Article', title: 'How could a supervisory approach to regulation work in practice?', date: '2025-09-10', sectors: ['Water'], expertise: ['Regulation'], authors: ['annabelle-ong', 'ecem-can'], summary: 'Part of our Cunliffe review paper series.', topic: 'cunliffe', sampleDate: true },
     { id: 'vodafone-three', type: 'Case study', title: 'Vodafone and Three UK: Clearing a complex merger through efficiency-based arguments', date: '2025-06-10', sectors: ['Communications'], expertise: ['Competition', 'Merger Benefits Unit'], authors: ['goran-serdarevic'], summary: 'Frontier advised Vodafone throughout the CMA’s review of the merger with Three UK.', url: 'case-study.html', sampleDate: true, commissioned: 'Vodafone' },
     { id: 'ff-infrastructure', type: 'Frontier Focus', title: 'Infrastructure in focus: the investment challenge: how to fund the infrastructure of the future', date: '2025-06-01', sectors: [], expertise: ['Finance', 'Public Policy'], summary: 'Newsletter edition.', sampleDate: true },
@@ -153,9 +153,9 @@ window.FE = (function () {
 
   /* Events (R53). Upcoming events are SAMPLES; past events are from the live list. */
   var EVENTS = [
-    { id: 'e-north-sea', title: '[Sample] North Sea trade-offs: a briefing for policymakers', date: '2026-11-12', time: '08:30–10:00', place: 'London', format: 'In person', topic: 'north-sea', upcoming: true, speakers: ['dan-roberts', 'claire-thornhill'] },
-    { id: 'e-competitive-edge', title: '[Sample] Competitive Edge: the competition year ahead', date: '2027-01-21', time: '08:00–09:30', place: 'Brussels', format: 'In person', upcoming: true, speakers: ['goran-serdarevic'] },
-    { id: 'e-careers', title: '[Sample] Careers in economic consulting: virtual open evening', date: '2026-11-04', time: '18:00–19:00', place: 'Online', format: 'Virtual', upcoming: true, speakers: [] },
+    { id: 'e-north-sea', title: 'North Sea trade-offs: a briefing for policymakers', date: '2026-11-12', time: '08:30–10:00', place: 'London', format: 'In person', topic: 'north-sea', upcoming: true, speakers: ['dan-roberts', 'claire-thornhill'] },
+    { id: 'e-competitive-edge', title: 'Competitive Edge: the competition year ahead', date: '2027-01-21', time: '08:00–09:30', place: 'Brussels', format: 'In person', upcoming: true, speakers: ['goran-serdarevic'] },
+    { id: 'e-careers', title: 'Careers in economic consulting: virtual open evening', date: '2026-11-04', time: '18:00–19:00', place: 'Online', format: 'Virtual', upcoming: true, speakers: [] },
     { id: 'e-berlin-drd', title: 'Berlin Dispute Resolution Days 2026', date: '2026-09-29', place: 'Berlin', format: 'In person', upcoming: false, materials: '[Slides]' },
     { id: 'e-fuels', title: 'Fuels of the Future', date: '2026-01-19', place: 'Berlin', format: 'In person', upcoming: false, materials: '[Slides]' },
     { id: 'e-fide', title: 'Competencia y cruasanes: plataformas digitales y competencia', date: '2025-11-27', place: 'FIDE Spaces', format: 'In person', upcoming: false, materials: '' },

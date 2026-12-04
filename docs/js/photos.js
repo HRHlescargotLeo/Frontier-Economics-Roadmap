@@ -1,5 +1,5 @@
 /* ==========================================================================
-   photos.js — Frontier Economics photography for the design layer (V2)
+   photos.js — Frontier Economics photography for the design layer 
 
    Swaps the illustrated placeholders for Frontier's own images, loaded
    directly from frontier-economics.com/media (collected from the live site on
@@ -99,7 +99,10 @@
     'insights library': '0lll5lvs/shutterstock_2725862785.jpg',
     'track record': 'b1hj4p25/shutterstock_1549657265_2.jpg',
     'big questions': 'i5tfj2wz/tree-questions.jpg',
-    'stay in touch': 'ky4daqo4/creative-abstract.jpg'
+    'stay in touch': 'ky4daqo4/creative-abstract.jpg',
+    'ask frontier': 'yvznhi3e/shutterstock_2818684011.jpg',
+    "what's working": 'bchnmkzv/power-grid-banner.jpg',
+    'find an expert': '2snlx5qc/shutterstock_2509320031.jpg'
   };
 
   /* Illustration tone by subject, so placeholders differ meaningfully. */
@@ -185,7 +188,7 @@
     /* Overview cards */
     document.querySelectorAll('.proto-thumb .wf-placeholder').forEach(function (el) {
       var t = text(el);
-      tone(el, t === 'talk to us' ? 'competition' : t === 'big questions' ? 'water' : t === 'stay in touch' ? 'policy' : t === 'insights library' ? 'energy' : 'merger');
+      tone(el, t === 'talk to us' ? 'competition' : t === 'big questions' ? 'water' : t === 'stay in touch' ? 'policy' : t === 'insights library' ? 'energy' : t === 'ask frontier' ? 'energy' : t === 'find an expert' ? 'competition' : 'merger');
       if (LABEL[t]) apply(el, m(LABEL[t], 900));
     });
     /* Any other placeholder still gets a tone */
