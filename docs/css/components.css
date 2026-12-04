@@ -785,3 +785,52 @@ a.tag:hover { border-color: var(--wf-action); color: var(--wf-action); text-deco
 .journey-list li { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; padding: 0.75rem 1rem; background: var(--wf-surface); }
 .journey-list span { padding: 0.15rem 0.5rem; border: 1px solid var(--wf-border-strong); background: var(--wf-page); font-size: 0.9375rem; }
 .ex-facelift .option-cards { margin-bottom: 0.75rem; }
+
+/* People directory and profile (separate project) */
+.dir-search { max-width: 860px; margin-bottom: 1.5rem; }
+.dir-combo { position: relative; display: flex; gap: 0.5rem; }
+.dir-combo input { flex: 1 1 auto; min-width: 0; }
+.dir-suggest { position: absolute; z-index: 20; top: calc(100% + 4px); left: 0; right: 0; list-style: none; padding: 0.25rem 0; margin: 0; background: var(--wf-page); border: 1px solid var(--wf-border-strong); box-shadow: 0 8px 24px rgba(0,0,0,0.12); }
+.dir-suggest li { padding: 0.55rem 0.9rem; cursor: pointer; display: grid; gap: 0.1rem; }
+.dir-suggest li span { font-size: 0.8125rem; color: var(--wf-text-muted); }
+.dir-suggest li:hover, .dir-suggest li.is-active { background: var(--wf-surface); }
+.dir-popular { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.75rem; margin-top: 0.75rem; }
+.dir-popular .chip-row { margin: 0; }
+.dir-layout { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); gap: 2rem; align-items: start; margin-bottom: 2rem; }
+@media (max-width: 900px) { .dir-layout { grid-template-columns: minmax(0, 1fr); gap: 1rem; } }
+.dir-filters summary { font-weight: 700; cursor: pointer; padding: 0.5rem 0; }
+.dir-filters .facet-group { margin: 0 0 1rem; border: 0; padding: 0; }
+.dir-filters .check { display: flex; align-items: center; gap: 0.5rem; font-size: 0.9375rem; padding: 0.2rem 0; }
+.dir-filters .check .count-n { margin-left: auto; color: var(--wf-text-muted); font-size: 0.8125rem; }
+.dir-filters .check.is-empty { color: var(--wf-text-muted); }
+.results-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem 1rem; }
+.dir-sort select { margin-left: 0.4rem; width: auto; }
+.dir-list { list-style: none; padding: 0; margin: 1rem 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem 1.25rem; }
+@media (max-width: 1100px) { .dir-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .dir-list { grid-template-columns: minmax(0, 1fr); } }
+.dir-list .empty-state { grid-column: 1 / -1; }
+.dir-card { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 0.9rem; align-items: start; }
+.dir-card .wf-placeholder.avatar { width: 84px; }
+.dir-card h3 { font-size: 1.0625rem; margin: 0 0 0.15rem; }
+.dir-role { font-size: 0.875rem; color: var(--wf-text-muted); margin: 0 0 0.35rem; }
+.dir-why { font-size: 0.8125rem; font-weight: 600; margin: 0 0 0.35rem; }
+.dir-line { font-size: 0.875rem; margin: 0; }
+.load-more { margin-top: 0.5rem; }
+.pf-layout { display: grid; grid-template-columns: minmax(0, 17rem) minmax(0, 1fr); gap: 3rem; align-items: start; margin: 1rem 0 2.5rem; }
+@media (max-width: 900px) { .pf-layout { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; } }
+.pf-rail section { padding: 1rem 0; border-top: 1px solid var(--wf-border); }
+.pf-rail section p { margin: 0.25rem 0 0; }
+.pf-photo { display: block; width: 100%; aspect-ratio: 4 / 5 !important; margin-bottom: 1rem; }
+.pf-actions { display: grid; gap: 0.5rem; }
+.pf-phone { font-size: 0.9375rem; }
+.pf-tags { display: flex; flex-wrap: wrap; gap: 0.35rem 0; }
+.pf-main h1 { margin-bottom: 0.75rem; }
+.pf-intro { font-size: 1.25rem; line-height: 1.5; padding-left: 1rem; border-left: 3px solid var(--wf-text); margin: 0 0 1.25rem; max-width: 60ch; }
+.pf-bio p { max-width: 70ch; }
+.pf-section { margin-top: 2rem; }
+.pf-work { padding-left: 1.1rem; display: grid; gap: 0.4rem; }
+.pf-talk { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.25rem 1.5rem; border: 2px solid var(--wf-text); margin-top: 2rem; }
+.pf-talk h2 { font-size: 1.25rem; margin: 0; }
+.pf-talk p { margin: 0.25rem 0 0; }
+.dir-filters .facet-group legend { float: none; display: block; }
+.dir-filters .facet-group > div { display: grid; gap: 0; }

@@ -456,3 +456,21 @@ header.sticky.proto-nav { background: var(--fe-espresso); border-bottom: 0; }
 .ask-people .wf-placeholder.avatar { width: 64px; font-size: 1rem; }
 .journey-list li { background: var(--fe-soft); border-left: 4px solid var(--fe-peacock); }
 .journey-list span { border-color: var(--fe-line); }
+/* People directory and profile, route A (editorial rule) from the Facelift */
+.dir-suggest { border: 0; border-top: 3px solid var(--fe-ink); }
+.dir-suggest li:hover, .dir-suggest li.is-active { background: var(--fe-greysky); }
+.dir-filters .facet-group legend { border-bottom: 1px solid var(--fe-ink); width: 100%; padding-bottom: 0.3rem; margin-bottom: 0.4rem; }
+.dir-filters summary { font-family: var(--fe-label); text-transform: uppercase; letter-spacing: 0.06em; }
+.dir-card { border-top: 1px solid var(--fe-ink); padding-top: 0.9rem; }
+.dir-card h3 a { text-decoration: none; }
+.dir-why { color: var(--fe-merlot); }
+.pf-rail section { border-top-color: var(--fe-ink); }
+.pf-photo { background-color: var(--fe-paper); }
+.pf-intro { border-left-color: var(--fe-merlot); font-family: var(--fe-body); font-weight: 300; }
+.pf-talk { border: 0; border-top: 4px solid var(--fe-ink); background: var(--fe-soft); }
+.pf-talk h2 { font-family: var(--fe-display); font-weight: 400; text-transform: uppercase; font-size: 1.5rem; }
+.pf-rail .wf-placeholder.avatar.pf-photo { width: 100%; max-width: 17rem; font-size: 3rem; }
+#profile > .crumbs { margin-top: 1.5rem; }
+.pf-rail section { padding: 0.75rem 0 1rem; }
+.pf-rail section > p, .pf-rail .pf-tags { margin-bottom: 0; }
+@media (max-width: 900px) { .pf-rail .wf-placeholder.avatar.pf-photo { max-width: 12rem; } }

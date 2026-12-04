@@ -17,7 +17,7 @@
         <p class="proposal-eyebrow">Separate project · People directory · ideas 49, 50</p>
         <div class="proposal-grid">
           <div><h2>What we're proposing</h2><p>Build the people directory already designed in the Facelift, as a project of its own, and put proper expertise data behind it: sectors, expertise, topics, testifying experience, languages, office, a one-line summary in each person's own words and links to their recent work. The same data then feeds the "Talk to our team" blocks, the credentials library and the people Ask Frontier suggests, so it is entered once and used everywhere.</p></div>
-          <div><h2>Why</h2><p>The live directory runs to 32 pages of nine. Its sector filter includes Opinion and Data Science, its service filter includes Automotive, and its office filter leaves out Amsterdam and Prague. The Facelift has designed the front end but left the build out of its current scope. Your 2027 scorecard sets a target that every Director and Executive Director has structured expertise data, and the strategy names intelligent expert-finding as a priority. This is the project that delivers both.</p></div>
+          <div><h2>Why</h2><p>The live directory runs to 32 pages of nine with a name and job title on each card, and five of its filter options return nobody. Of the 66 most senior profiles, 39 send "Email me" to an office inbox. The Facelift has designed the directory but left its build out of its current scope. Your 2027 scorecard sets a target that every Director and Executive Director has structured expertise data, and the strategy names intelligent expert-finding as a priority. This is the project that delivers both.</p></div>
         </div>
         <p class="proposal-foot"><b>Digital strategy:</b> Build visibility and authority (expertise discovery) · AI use case: expert and capability discovery · Scorecard: senior expert discoverability</p>
       </div>
@@ -31,41 +31,36 @@
       </div>
 
       <section class="ex-facelift" aria-labelledby="ex-fl-h">
-        <h2 id="ex-fl-h">Already designed in the Facelift</h2>
+        <h2 id="ex-fl-h">Try it</h2>
         <div class="option-cards">
-          <a class="option-card" href="https://hrhlescargotleo.github.io/FE-Facelift-Designed/03-people-directory.html" target="_blank" rel="noopener"><strong>People directory</strong><span>Live search with suggestions, a filter rail, result count and chips, one-line summaries, "Show more" instead of 32 pages of nine</span></a>
-          <a class="option-card" href="https://hrhlescargotleo.github.io/FE-Facelift-Designed/04-people-profile.html" target="_blank" rel="noopener"><strong>People profile</strong><span>Contact rail, expertise tags, languages, an intro line, biography and the person's latest insights</span></a>
+          <a class="option-card" href="~/pages/people.html"><strong>People directory</strong><span>All 287 people, searchable by name or by problem, with filters by sector, expertise, office and seniority</span></a>
+          <a class="option-card" href="~/pages/profile.html?id=jon-adlard"><strong>People profile</strong><span>Jon Adlard's profile, filled from the expertise record: what he works on, testifying experience, insights and recent work</span></a>
         </div>
-        <p class="small muted">Both open the Facelift design concepts in a new tab. This project builds the directory to that design and doesn't redesign either page.</p>
+        <p class="small muted">Both follow the Facelift's designs for the directory and profile. The Facelift settles how they look; this project builds the directory and the record behind both.</p>
       </section>
 
       <section class="ex-adds" aria-labelledby="ex-adds-h">
         <h2 id="ex-adds-h">What this project adds</h2>
         <ul class="feature-list">
           <li><b>One expertise record per person</b>, using the same sectors, expertise areas and topics as the rest of the site.</li>
-          <li><b>The directory itself</b>, built to the Facelift design, with search across names, summaries and expertise.</li>
+          <li><b>The directory itself</b>, built to the Facelift design, with search across names, summaries, expertise and what people have published.</li>
           <li><b>Links to their work</b>: articles, reports and credentials attached to the people who wrote or led them, so profiles stay current without extra editing.</li>
-          <li><b>One source for every "people" block</b>: sector and expertise pages, case studies, topic hubs and Ask Frontier all draw from the same record.</li>
+          <li><b>Enquiries that reach the person</b>: "Email" on a profile opens the enquiry form addressed to them, rather than a message to an office inbox.</li>
+          <li><b>One source for every "people" block</b>: sector and expertise pages, case studies, topic hubs and Ask Frontier all draw from the same record, and every name in this model now opens a profile.</li>
         </ul>
       </section>
 
-      <!-- Who can help with… -->
-      <section id="ex-finder" class="ex-finder" aria-labelledby="ex-find-h">
+      <section class="ex-finder" aria-labelledby="ex-find-h">
         <h2 id="ex-find-h">Who can help with…</h2>
-        <p class="muted">How the expertise data shows up for a visitor. Choose a need, then a person to see the record behind their card.</p>
-        <div class="chip-row" role="group" aria-label="Choose a need">
-          <button type="button" class="chip" data-need="north-sea" aria-pressed="true">North Sea oil and gas</button>
-          <button type="button" class="chip" data-need="mergers" aria-pressed="false">Merger control</button>
-          <button type="button" class="chip" data-need="witness" aria-pressed="false">An expert witness</button>
-          <button type="button" class="chip" data-need="water" aria-pressed="false">Water regulation</button>
-          <button type="button" class="chip" data-need="ai" aria-pressed="false">Economics of AI</button>
+        <p class="muted">Each of these opens the directory with a problem search, and each card says why the person appears.</p>
+        <div class="chip-row">
+          <a class="chip" href="~/pages/people.html?q=North%20Sea%20oil%20and%20gas">North Sea oil and gas</a>
+          <a class="chip" href="~/pages/people.html?q=Merger%20control">Merger control</a>
+          <a class="chip" href="~/pages/people.html?q=Expert%20witness">An expert witness</a>
+          <a class="chip" href="~/pages/people.html?q=Water%20regulation">Water regulation</a>
+          <a class="chip" href="~/pages/people.html?q=Economics%20of%20AI">Economics of AI</a>
         </div>
-        <div class="ex-layout">
-          <div id="ex-results" aria-live="polite"></div>
-          <aside class="panel surface ex-record" id="ex-record" aria-live="polite"></aside>
-        </div>
-        <p class="wf-note" data-note="1"><span class="wf-note-label">Behaviour</span>People are matched on their expertise record and on what they have published, so the reason each person appears is shown on their card. In the built directory this sits alongside the Facelift's search and filters rather than replacing them.</p>
-        <p class="wf-note query" data-note="2"><span class="wf-note-label">Question for Frontier</span>Who keeps expertise records up to date, and should people write their own one-line summary? The scorecard target makes this the first thing to agree.</p>
+        <p class="wf-note query" data-note="1"><span class="wf-note-label">Question for Frontier</span>Who keeps expertise records up to date, and should people write their own one-line summary? The scorecard target makes this the first thing to agree.</p>
       </section>
     </div>
   </main>
@@ -73,6 +68,8 @@
   <!-- @@include footer.html -->
   <script src="~/js/wireframe-core.js"></script>
   <script src="~/js/data.js"></script>
+  <script src="~/js/people.js"></script>
+  <script src="~/js/directory.js"></script>
   <script src="~/js/wireframe.js"></script>
   <script src="~/js/strategy.js"></script>
   <script src="~/js/photos.js"></script>

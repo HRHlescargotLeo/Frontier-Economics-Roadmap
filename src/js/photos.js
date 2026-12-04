@@ -174,6 +174,16 @@
         ph.textContent = initials(name) || 'Photo';
       }
       if (PEOPLE[name]) apply(ph, m(PEOPLE[name], 360), 'has-photo');
+      else if (window.FE_DIR && window.FE_DIR.byName[name] && !ph.hasAttribute('data-portrait')) apply(ph, m(window.FE_DIR.byName[name].img, 360), 'has-photo');
+    });
+    /* Directory and profile portraits (people.js) */
+    document.querySelectorAll('[data-portrait]').forEach(function (el) {
+      if (!el.hasAttribute('data-initials')) {
+        var n = el.getAttribute('data-initials-for') || '';
+        el.setAttribute('data-initials', initials(n));
+        el.textContent = initials(n) || 'Photo';
+      }
+      apply(el, m(el.getAttribute('data-portrait'), el.id === 'pf-photo' ? 720 : 360), 'has-photo');
     });
     /* Article and case study hero */
     var title = text(document.getElementById('ar-title')) || text(document.querySelector('#case-study h1'));

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>People directory — Frontier prototype</title>
+  <link rel="stylesheet" href="~/css/base.css">
+  <link rel="stylesheet" href="~/css/components.css">
+  <link rel="stylesheet" href="~/css/theme.css">
+</head>
+<body>
+  <!-- @@include header.html -->
+
+  <main id="main" class="flush">
+    <aside class="proposal" aria-label="About this page">
+      <div class="container">
+        <p class="proposal-eyebrow">Separate project · People directory · ideas 49, 50</p>
+        <div class="proposal-grid">
+          <div><h2>What we're proposing</h2><p>The people directory as the Facelift designed it: one search box that takes a name or a problem, suggestions as you type, a filter rail with counts, chips for what is applied, a line about each person and "Show more" instead of pages. What this project adds is the expertise record behind it, so searching for "North Sea" or "expert witness" finds the right people and says why each one appears.</p></div>
+          <div><h2>Why</h2><p>The live directory runs to 32 pages of nine, and its cards show a name and job title only. Four of its sector options (International Trade, Public Policy, Data Science and Opinion) and the Automotive service return nobody, and the office filter leaves out Amsterdam and Prague. A client who knows the problem but not the name has no way in.</p></div>
+        </div>
+        <p class="proposal-foot"><b>Digital strategy:</b> Build visibility and authority (expertise discovery, intelligent expert-finding) · Scorecard: senior expert discoverability</p>
+      </div>
+    </aside>
+
+    <div class="container" id="dir">
+      <div class="page-intro">
+        <ol class="crumbs"><li><a href="#">Home</a></li><li><a href="#">About</a></li><li>People</li></ol>
+        <h1>People</h1>
+        <p class="standfirst">Who we are says a lot about what we do</p>
+        <p class="lead">Search for someone by name, or by the problem you are working on.</p>
+      </div>
+
+      <form id="dir-form" class="dir-search" role="search" aria-label="Search people" novalidate>
+        <label class="visually-hidden" for="dir-q">Search people</label>
+        <div class="dir-combo">
+          <input type="search" id="dir-q" autocomplete="off" placeholder="A name, or a problem: merger control, North Sea, expert witness" role="combobox" aria-expanded="false" aria-controls="dir-suggest" aria-autocomplete="list">
+          <button type="submit" class="btn">Search</button>
+          <ul class="dir-suggest" id="dir-suggest" role="listbox" hidden></ul>
+        </div>
+        <div class="dir-popular"><span class="h-small">Popular</span><div class="chip-row" id="dir-popular"></div></div>
+      </form>
+      <p class="wf-note" data-note="1"><span class="wf-note-label">Behaviour</span>Type "ber" for suggestions; names open the profile, areas run a search. A problem search matches the expertise record and what people have published, and each card says why the person appears. Filters, search and sort are in the address, so a view can be shared.</p>
+
+      <div class="dir-layout">
+        <details class="dir-filters" id="dir-filters">
+          <summary>Filter by</summary>
+          <fieldset class="facet-group"><legend>Sector</legend><div id="dir-f-sector"></div></fieldset>
+          <fieldset class="facet-group"><legend>Expertise</legend><div id="dir-f-expertise"></div></fieldset>
+          <fieldset class="facet-group"><legend>Office</legend><div id="dir-f-office"></div></fieldset>
+          <fieldset class="facet-group"><legend>Seniority</legend><div id="dir-f-level"></div></fieldset>
+          <p class="wf-note query" data-note="2"><span class="wf-note-label">Question for Frontier</span>Amsterdam and Prague have no one listed against them today. Who should appear there, and should the filter show offices with no one yet?</p>
+        </details>
+        <div class="dir-main">
+          <div class="results-bar">
+            <p class="result-count" id="dir-count" aria-live="polite"></p>
+            <label class="dir-sort" for="dir-sort">Sort <select id="dir-sort"><option value="relevance">Best match</option><option value="az">A–Z by surname</option><option value="seniority">Seniority</option></select></label>
+          </div>
+          <div class="active-filters" id="dir-chips"></div>
+          <ul class="dir-list" id="dir-results"></ul>
+          <button type="button" class="btn btn-secondary load-more" id="dir-more">Show more people</button>
+          <p class="wf-note" data-note="3"><span class="wf-note-label">Behaviour</span>All 287 people, with their job titles, offices, sectors and expertise as the live directory's filters return them today. The line under each name is the opening of the live biography where there is one; the expertise record would replace it with a line in the person's own words, and cards fall back to their areas where it hasn't been written.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- @@include footer.html -->
+  <script src="~/js/wireframe-core.js"></script>
+  <script src="~/js/data.js"></script>
+  <script src="~/js/people.js"></script>
+  <script src="~/js/directory.js"></script>
+  <script src="~/js/wireframe.js"></script>
+  <script src="~/js/strategy.js"></script>
+  <script src="~/js/photos.js"></script>
+</body>
+</html>

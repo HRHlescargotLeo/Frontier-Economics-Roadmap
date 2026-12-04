@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>People profile — Frontier prototype</title>
+  <link rel="stylesheet" href="~/css/base.css">
+  <link rel="stylesheet" href="~/css/components.css">
+  <link rel="stylesheet" href="~/css/theme.css">
+</head>
+<body>
+  <!-- @@include header.html -->
+
+  <main id="main" class="flush">
+    <aside class="proposal" aria-label="About this page">
+      <div class="container">
+        <p class="proposal-eyebrow">Separate project · People profile · ideas 49, 50</p>
+        <div class="proposal-grid">
+          <div><h2>What we're proposing</h2><p>The profile as the Facelift designed it (contact rail, what they work on, languages, an introduction in their own words, biography and their latest insights), filled from the same expertise record as the directory. The record adds what a client needs to judge fit: their office, testifying experience, recent engagements and colleagues in the same area, and "Email" goes to the person rather than an office inbox.</p></div>
+          <div><h2>Why</h2><p>Of the 66 Directors, Executive Directors and Managing Directors and the Chair on the live site, 39 have an "Email me" button that opens a message to a general office address, 18 list no related articles and 33 list no related sectors or services. Your scorecard asks that every Director and Executive Director has structured expertise data; this is where it shows.</p></div>
+        </div>
+        <p class="proposal-foot"><b>Digital strategy:</b> Build visibility and authority (expertise discovery) · Strengthen client growth infrastructure (route enquiries to the right person) · Scorecard: senior expert discoverability</p>
+      </div>
+    </aside>
+
+    <div class="container" id="profile">
+      <ol class="crumbs"><li><a href="#">Home</a></li><li><a href="~/pages/people.html">People</a></li><li id="pf-crumb"></li></ol>
+      <div class="pf-layout">
+        <aside class="pf-rail" aria-label="Contact and expertise">
+          <span class="wf-placeholder avatar pf-photo" id="pf-photo"></span>
+          <section><h2 class="h-small">Contact</h2>
+            <p class="pf-actions"><a class="btn btn-block" id="pf-email" href="#">Email</a><span class="pf-phone">Phone <b id="pf-phone"></b></span><a href="#">LinkedIn profile</a></p>
+          </section>
+          <section><h2 class="h-small">Works on</h2><p class="pf-tags" id="pf-works"></p></section>
+          <section><h2 class="h-small">Office</h2><p id="pf-office"></p></section>
+          <section id="pf-test-row" hidden><h2 class="h-small">Testifying experience</h2><p id="pf-test"></p></section>
+          <section><h2 class="h-small">Languages</h2><p>[Languages]</p></section>
+          <p class="wf-note" data-note="1"><span class="wf-note-label">Behaviour</span>"Email" opens the enquiry form addressed to this person, so the enquiry is tracked and reaches them rather than an office inbox. Office, languages and testifying experience come from the expertise record.</p>
+        </aside>
+        <div class="pf-main">
+          <p class="area-kind" id="pf-kicker"></p>
+          <h1 id="pf-name"></h1>
+          <p class="pf-intro" id="pf-intro"></p>
+          <div class="pf-bio" id="pf-bio"></div>
+          <p class="wf-note query" data-note="2"><span class="wf-note-label">Question for Frontier</span>Should people write their own introduction line? It is the same field the directory shows, so the two never drift apart.</p>
+
+          <section class="pf-section" aria-labelledby="pf-ins-h">
+            <div class="section-head"><h2 id="pf-ins-h">Insights</h2></div>
+            <div class="chip-row" id="pf-tabs" role="group" aria-label="Filter by type"></div>
+            <div id="pf-insights"></div>
+            <p class="wf-note" data-note="3"><span class="wf-note-label">Behaviour</span>The latest six pieces this person wrote or contributed to, newest first. Titles and dates are the related articles on the live profile, plus anything by them in this model.</p>
+          </section>
+          <section class="pf-section" id="pf-work-sec" aria-labelledby="pf-work-h" hidden>
+            <div class="section-head"><h2 id="pf-work-h">Recent work</h2><a href="~/pages/credentials.html">Credentials library</a></div>
+            <ul class="pf-work" id="pf-work"></ul>
+          </section>
+          <section class="pf-section" aria-labelledby="pf-rel-h">
+            <h2 id="pf-rel-h" class="h-small">Related sectors and services</h2>
+            <div class="chip-row" id="pf-related"></div>
+          </section>
+          <div class="pf-talk"><div><h2>Working on something similar?</h2><p>Send a short note and it goes straight to them.</p></div><a class="btn" id="pf-talk" href="#">Talk to us</a></div>
+          <section class="pf-section" id="pf-coll-sec" aria-labelledby="pf-coll-h">
+            <div class="section-head"><h2 id="pf-coll-h">Colleagues</h2><a id="pf-coll-all" href="~/pages/people.html">See everyone</a></div>
+            <ul class="team-grid" id="pf-coll"></ul>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- @@include footer.html -->
+  <script src="~/js/wireframe-core.js"></script>
+  <script src="~/js/data.js"></script>
+  <script src="~/js/people.js"></script>
+  <script src="~/js/directory.js"></script>
+  <script src="~/js/wireframe.js"></script>
+  <script src="~/js/strategy.js"></script>
+  <script src="~/js/photos.js"></script>
+</body>
+</html>
